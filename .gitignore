@@ -1,0 +1,8 @@
+# KITTI data (download separately, see README)
+data/
+*.zip
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+.venv/
